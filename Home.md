@@ -4,6 +4,6 @@ Here, you’ll find important information on Pets Overhaul.
 
 -This mod is an addon to [DragN’s Livestock Overhaul](https://www.curseforge.com/minecraft/mc-mods/dragns-livestock-overhaul) and cannot run without it.
 
-(Img)
+![pets_overhaul](https://github.com/user-attachments/assets/d0bf7c3c-8ae7-48f9-bf2d-ce179f2c5d54)
 
 Discord: https://discord.gg/2WznNTtVac
