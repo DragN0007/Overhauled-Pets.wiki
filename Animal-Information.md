@@ -1,6 +1,6 @@
 ## O-Pets
 
-All O-Pets have a new “Wander” mode which can be activated by shift-right clicking the animal while it’s standing.
+All O-Pets have a new “Wander” mode which can be activated by shift-right clicking the animal while it’s standing. Shift-right click again to put it back into “Follow” mode.
 
 ## The Wolf
 
