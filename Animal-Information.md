@@ -1,0 +1,80 @@
+**O-Pets**
+
+All O-Pets have a new “Wander” mode which can be activated by shift-right clicking the animal while it’s standing.
+
+**The Wolf**
+
+O-Wolves work very similarly to vanilla wolves. However, they do have a few new features and traits to be aware of.
+
+O-Wolves hunt o-livestock. Sheep, cows, chickens, pigs, rabbits, goats and horses. They also hunt foxes, ocelots, cats and even domesticated dogs.
+
+-Tamed O-Wolves don’t hunt livestock unless told. 
+
+-Wild O-Wolves will be attacked & killed by guardian dog breeds by nature.
+
+-Tamed O-Wolves will slowly regain health if hurt, and will panic and run away from a fight if under 33% health. 
+
+**The Ocelot**
+
+O-Ocelots can now be fully tamed and will follow the player like they used to in older Minecraft versions.
+
+Wild O-Ocelots hunt chickens, rabbits, parrots and frogs.
+
+**The Dog**
+
+O-Dogs come in a few new different breeds. They spawn alongside cats in villages.
+
+O-Dogs, much like O-Wolves, slowly regenerate their health if hurt, and run away from fights if under 33% health.
+
+-The **Doberman** is a great guarding breed. They will attack hostile monsters without being provoked, making them an amazing bodyguard.
+
+-The **Husky** is a great dog to bring on adventures. You can add a saddlebag-harness to your Husky by right-clicking it with a chest. They can also walk over powdered snow without falling in!
+
+-The **Labrador** can hunt chickens for you. Simply walk to your favorite spot with lots of chickens around and set it to Wander mode to allow it to hunt.
+
+-The **Great Pyrenees** is a livestock guardian dog. They will kill wild O-Wolves and O-Foxes on sight, making them amazing herd protectors. As guardians, they’ll follow sheep, cows, goats, pigs, chickens, and rabbits closely behind so they can protect them if needed.
+
+-The **Border Collie** is a herding dog. Your sheep, cows, and goats will run from them automatically, and they’ll follow. Might be a good way to keep your herd moving around the pasture. Keep in mind that herding dogs don’t act as guardians.
+
+**The Cat**
+
+The O-Cat comes in a Common Cat and in other breeds. 
+
+O-Cats have a chance to bring you gifts randomly, rather than just after sleeping as long as they’re in Follow mode and not sitting.
+
+The Common Cat comes in many different coats, markings, and eye colors.
+
+Other breeds include:
+-Maine Coon
+
+*O-Cats do not scare away creepers. (Yet.)
+
+**The Parrot**
+
+Parrots are now split up into multiple species. These include:
+
+-Macaws
+-Cockatiels
+-Ringneck Parrots
+
+Each one can still be found in Jungles. They too can be told to wander by shift-right clicking. Just make sure to keep an eye on them so they don’t fly away!
+
+**The Fox**
+
+O-Foxes can be fully tamed with things like raw chicken, rabbit, cat, or sweet berries, beetroots, or glow berries.
+
+Wild O-Foxes only come in red, silver, and white. However, when bred, you have a small chance of breeding in a “domestic” color and/ or marking.
+
+Wild O-Foxes hunt chickens, rabbits, frogs and common cats.
+
+**The Axolotl**
+
+O-Axolotls act similarly to their vanilla counterparts, but are smaller and have many more colors and markings.
+
+O-Axolotls can only stay on land for up to 2.5 minutes instead of the original five.
+
+**The Tropical Fish**
+
+Tropical Fish work exactly the same as their vanilla counterparts. They simply have a more complex model and different colors and markings.
+
+If killed, they have a chance to drop Tropical Fish Roe, which can be placed to hatch a baby tropical fish fry.
