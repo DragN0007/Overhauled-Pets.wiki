@@ -2,6 +2,8 @@
 
 All O-Pets have a new “Wander” mode which can be activated by shift-right clicking the animal while it’s standing. Shift-right click again to put it back into “Follow” mode.
 
+For animals that have chests, sit them down before right-clicking them to access their inventory.
+
 ## The Wolf
 
 O-Wolves work very similarly to vanilla wolves. However, they do have a few new features and traits to be aware of.
