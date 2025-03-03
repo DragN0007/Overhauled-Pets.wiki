@@ -40,6 +40,10 @@ O-Dogs, much like O-Wolves, slowly regenerate their health if hurt, and run away
 
 -(1.2) The **Bernese Mountain Dog** is a livestock guardian dog with an incredible constitution and bite. When chested, they can hold up to 21 slots of items. As guardians, they follow livestock animals to protect them.
 
+-(1.2) The **Australian Shepherd** is a herding dog. Your sheep, cows, and goats will run from them automatically, and they’ll follow. Might be a good way to keep your herd moving around the pasture. Keep in mind that herding dogs don’t act as guardians.
+
+-(1.2) The **Bloodhound** can hunt game for you. Simply walk to your favorite spot with lots of game animals around and set it to Wander mode to allow it to hunt. Game includes animals like Caribou, Chickens, Rabbits, Pigs, Foxes and Goats. For larger game, such as Caribou, it would be smart to use multiple dogs to ensure a takedown, since larger game can/ will fight back.
+
 ## The Cat
 
 The O-Cat comes in a Common Cat and in other breeds. 
