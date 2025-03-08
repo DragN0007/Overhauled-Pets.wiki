@@ -36,7 +36,7 @@ O-Dogs, much like O-Wolves, slowly regenerate their health if hurt, and run away
 
 -The **Labrador** can hunt chickens for you. Simply walk to your favorite spot with lots of chickens around and set it to Wander mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they *can* pick up any item, they actively seek out animal loot. 
 
-Shift-right-click a Labrador to toggle “Hunting Mode”.
+Shift-left-click a Labrador to toggle “Hunting Mode”.
 
 -The **Great Pyrenees** is a livestock guardian dog. They will kill wild O-Wolves and O-Foxes on sight, making them amazing herd protectors. As guardians, they’ll follow sheep, cows, goats, pigs, chickens, and rabbits closely behind so they can protect them if needed.
 
@@ -48,11 +48,11 @@ Shift-right-click a Labrador to toggle “Hunting Mode”.
 
 -(1.2) The **Bloodhound** can hunt game for you. Simply walk to your favorite spot with lots of game animals around and set it to Wander mode to allow it to hunt. Game includes animals like Caribou, Chickens, Rabbits, Pigs, Foxes and Goats. For larger game, such as Caribou, it would be smart to use multiple dogs to ensure a takedown, since larger game can/ will fight back.
 
-Shift-right-click a Bloodhound to toggle “Hunting Mode”.
+Shift-left-click a Bloodhound to toggle “Hunting Mode”.
 
 -(1.3) The **Cocker Spaniel** can hunt chickens for you. Simply walk to your favorite spot with lots of chickens around and set it to Wander mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they *can* pick up any item, they actively seek out animal loot. 
 
-Shift-right-click a Cocker Spaniel to toggle “Hunting Mode”.
+Shift-left-click a Cocker Spaniel to toggle “Hunting Mode”.
 
 ## The Cat
 
