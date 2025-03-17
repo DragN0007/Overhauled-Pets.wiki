@@ -34,7 +34,7 @@ O-Dogs, much like O-Wolves, slowly regenerate their health if hurt, and run away
 
 -The **Husky** is a great dog to bring on adventures. You can add a saddlebag-harness to your Husky by right-clicking it with a chest. They can also walk over powdered snow without falling in!
 
--The **Labrador** can hunt chickens for you. Simply walk to your favorite spot with lots of chickens around and set it to Wander mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they *can* pick up any item, they actively seek out animal loot. 
+-The **Labrador** can hunt chickens for you. Simply walk to your favorite spot with lots of chickens around and set it to Hunting mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they *can* pick up any item, they actively seek out animal loot. 
 
 Shift-left-click a Labrador to toggle “Hunting Mode”.
 
@@ -46,13 +46,17 @@ Shift-left-click a Labrador to toggle “Hunting Mode”.
 
 -(1.2) The **Australian Shepherd** is a herding dog. Your sheep, cows, and goats will run from them automatically, and they’ll follow. Might be a good way to keep your herd moving around the pasture. Keep in mind that herding dogs don’t act as guardians.
 
--(1.2) The **Bloodhound** can hunt game for you. Simply walk to your favorite spot with lots of game animals around and set it to Wander mode to allow it to hunt. Game includes animals like Caribou, Chickens, Rabbits, Pigs, Foxes and Goats. For larger game, such as Caribou, it would be smart to use multiple dogs to ensure a takedown, since larger game can/ will fight back.
+-(1.2) The **Bloodhound** can hunt game for you. Simply walk to your favorite spot with lots of game animals around and set it to Hunting mode to allow it to hunt. Game includes animals like Caribou, Chickens, Rabbits, Pigs, Foxes and Goats. For larger game, such as Caribou, it would be smart to use multiple dogs to ensure a takedown, since larger game can/ will fight back.
 
 Shift-left-click a Bloodhound to toggle “Hunting Mode”.
 
--(1.3) The **Cocker Spaniel** can hunt chickens for you. Simply walk to your favorite spot with lots of chickens around and set it to Wander mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they *can* pick up any item, they actively seek out animal loot. 
+-(1.3) The **Cocker Spaniel** can hunt chickens for you. Simply walk to your favorite spot with lots of chickens around and set it to Hunting mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they *can* pick up any item, they actively seek out animal loot. 
 
 Shift-left-click a Cocker Spaniel to toggle “Hunting Mode”.
+
+-(1.3) The **Whippet** can hunt rabbits for you. Simply walk to your favorite spot with lots of rabbits around and set it to Hunting mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they *can* pick up any item, they actively seek out animal loot. 
+
+Shift-left-click a Whippet to toggle “Hunting Mode”.
 
 ## The Cat
 
