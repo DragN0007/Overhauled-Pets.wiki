@@ -54,9 +54,13 @@ Shift-left-click a Bloodhound to toggle “Hunting Mode”.
 
 Shift-left-click a Cocker Spaniel to toggle “Hunting Mode”.
 
--(1.3) The **Whippet** can hunt rabbits for you. Simply walk to your favorite spot with lots of rabbits around and set it to Hunting mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they *can* pick up any item, they actively seek out animal loot. 
+-(1.5) The **Whippet** can hunt rabbits for you. Simply walk to your favorite spot with lots of rabbits around and set it to Hunting mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they *can* pick up any item, they actively seek out animal loot. 
 
 Shift-left-click a Whippet to toggle “Hunting Mode”.
+
+-(1.5) The **Rottweiler** is a player guard dog. Set it to Guard mode to allow it to both hunt and pick up loot from *monsters*.
+
+Shift-left-click a Rottweiler to toggle “Guard Mode”. 
 
 ## The Cat
 
