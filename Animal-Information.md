@@ -56,13 +56,13 @@ Shift-left-click a **Hunting** or **Guard** dog to switch modes.
 
 -The **Beagle** can hunt rabbits for you. Simply walk to your favorite spot with lots of rabbits around and set it to Hunting mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they can pick up any item, they actively seek out animal loot.
 
--The Coonhound can hunt game for you. Simply walk to your favorite spot with lots of game animals around and set it to Hunting mode to allow it to hunt. Game includes animals like Caribou, Chickens, Rabbits, Pigs, Foxes and Goats. For larger game, such as Caribou, it would be smart to use multiple dogs to ensure a takedown, since larger game can/ will fight back.\
+-The **Coonhound **can hunt game for you. Simply walk to your favorite spot with lots of game animals around and set it to Hunting mode to allow it to hunt. Game includes animals like Caribou, Chickens, Rabbits, Pigs, Foxes and Goats. For larger game, such as Caribou, it would be smart to use multiple dogs to ensure a takedown, since larger game can/ will fight back.\
 
--The Foxhound can hunt foxes for you. Let your Foxhound wander in your chicken coop and set it to Hunting mode to allow it to hunt.
+-The **Foxhound **can hunt foxes for you. Let your Foxhound wander in your chicken coop and set it to Hunting mode to allow it to hunt.
 
--The Jack Russel can hunt rabbits and chickens for you. Simply walk to your favorite spot with lots of rabbits/ chickens around and set it to Hunting mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they can pick up any item, they actively seek out animal loot.
+-The **Jack Russel **can hunt rabbits and chickens for you. Simply walk to your favorite spot with lots of rabbits/ chickens around and set it to Hunting mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they can pick up any item, they actively seek out animal loot.
 
--(DDD Compat) The American Ridgeback can hunt medium and small dinosaurs for you. Set it to Hunting mode to allow it to hunt dinos.
+-(DDD Compat) The **American Ridgeback** can hunt medium and small dinosaurs for you. Set it to Hunting mode to allow it to hunt dinos.
 
 ## The Cat
 
