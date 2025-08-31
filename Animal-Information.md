@@ -28,7 +28,9 @@ Wild O-Ocelots hunt chickens, rabbits, parrots and frogs.
 
 O-Dogs come in a few new different breeds. They spawn alongside cats in villages.
 
-O-Dogs, much like O-Wolves, slowly regenerate their health if hurt, and run away from fights if under 33% health.
+O-Dogs, much like O-Wolves, slowly regenerate their health if hurt, and run away from fights if under 33% health. Some breeds, such as the Common Dog, Doberman, Husky, Great Pyrenees, Bernese Mountain Dog, Bloodhound, Rottweiler and American Ridgeback can wear Dog Armor.
+
+Shift-left-click a **Hunting** or **Guard** dog to switch modes.
 
 -The **Doberman** is a great guarding breed. They will attack hostile monsters without being provoked, making them an amazing bodyguard.
 
@@ -36,31 +38,31 @@ O-Dogs, much like O-Wolves, slowly regenerate their health if hurt, and run away
 
 -The **Labrador** can hunt chickens for you. Simply walk to your favorite spot with lots of chickens around and set it to Hunting mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they *can* pick up any item, they actively seek out animal loot. 
 
-Shift-left-click a Labrador to toggle “Hunting Mode”.
-
 -The **Great Pyrenees** is a livestock guardian dog. They will kill wild O-Wolves and O-Foxes on sight, making them amazing herd protectors. As guardians, they’ll follow sheep, cows, goats, pigs, chickens, and rabbits closely behind so they can protect them if needed.
 
 -The **Border Collie** is a herding dog. Your sheep, cows, and goats will run from them automatically, and they’ll follow. Might be a good way to keep your herd moving around the pasture. Keep in mind that herding dogs don’t act as guardians.
 
--(1.2) The **Bernese Mountain Dog** is a livestock guardian dog with an incredible constitution and bite. When chested, they can hold up to 21 slots of items. As guardians, they follow livestock animals to protect them.
+-The **Bernese Mountain Dog** is a livestock guardian dog with an incredible constitution and bite. When chested, they can hold up to 21 slots of items. As guardians, they follow livestock animals to protect them.
 
--(1.2) The **Australian Shepherd** is a herding dog. Your sheep, cows, and goats will run from them automatically, and they’ll follow. Might be a good way to keep your herd moving around the pasture. Keep in mind that herding dogs don’t act as guardians.
+-The **Australian Shepherd** is a herding dog. Your sheep, cows, and goats will run from them automatically, and they’ll follow. Might be a good way to keep your herd moving around the pasture. Keep in mind that herding dogs don’t act as guardians.
 
--(1.2) The **Bloodhound** can hunt game for you. Simply walk to your favorite spot with lots of game animals around and set it to Hunting mode to allow it to hunt. Game includes animals like Caribou, Chickens, Rabbits, Pigs, Foxes and Goats. For larger game, such as Caribou, it would be smart to use multiple dogs to ensure a takedown, since larger game can/ will fight back.
+-The **Bloodhound** can hunt game for you. Simply walk to your favorite spot with lots of game animals around and set it to Hunting mode to allow it to hunt. Game includes animals like Caribou, Chickens, Rabbits, Pigs, Foxes and Goats. For larger game, such as Caribou, it would be smart to use multiple dogs to ensure a takedown, since larger game can/ will fight back.
 
-Shift-left-click a Bloodhound to toggle “Hunting Mode”.
+-The **Cocker Spaniel** can hunt chickens for you. Simply walk to your favorite spot with lots of chickens around and set it to Hunting mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they *can* pick up any item, they actively seek out animal loot. 
 
--(1.3) The **Cocker Spaniel** can hunt chickens for you. Simply walk to your favorite spot with lots of chickens around and set it to Hunting mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they *can* pick up any item, they actively seek out animal loot. 
+-The **Whippet** can hunt rabbits for you. Simply walk to your favorite spot with lots of rabbits around and set it to Hunting mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they *can* pick up any item, they actively seek out animal loot. 
 
-Shift-left-click a Cocker Spaniel to toggle “Hunting Mode”.
+-The **Rottweiler** is a player guard dog. Set it to Guard mode to allow it to both hunt and pick up loot from *monsters*.
 
--(1.5) The **Whippet** can hunt rabbits for you. Simply walk to your favorite spot with lots of rabbits around and set it to Hunting mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they *can* pick up any item, they actively seek out animal loot. 
+-The **Beagle** can hunt rabbits for you. Simply walk to your favorite spot with lots of rabbits around and set it to Hunting mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they can pick up any item, they actively seek out animal loot.
 
-Shift-left-click a Whippet to toggle “Hunting Mode”.
+-The Coonhound can hunt game for you. Simply walk to your favorite spot with lots of game animals around and set it to Hunting mode to allow it to hunt. Game includes animals like Caribou, Chickens, Rabbits, Pigs, Foxes and Goats. For larger game, such as Caribou, it would be smart to use multiple dogs to ensure a takedown, since larger game can/ will fight back.\
 
--(1.5) The **Rottweiler** is a player guard dog. Set it to Guard mode to allow it to both hunt and pick up loot from *monsters*.
+-The Foxhound can hunt foxes for you. Let your Foxhound wander in your chicken coop and set it to Hunting mode to allow it to hunt.
 
-Shift-left-click a Rottweiler to toggle “Guard Mode”. 
+-The Jack Russel can hunt rabbits and chickens for you. Simply walk to your favorite spot with lots of rabbits/ chickens around and set it to Hunting mode to allow it to hunt. They can also pick up items and keep them in their inventory. While they can pick up any item, they actively seek out animal loot.
+
+-(DDD Compat) The American Ridgeback can hunt medium and small dinosaurs for you. Set it to Hunting mode to allow it to hunt dinos.
 
 ## The Cat
 
