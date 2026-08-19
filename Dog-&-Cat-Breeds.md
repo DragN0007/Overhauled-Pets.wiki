@@ -36,14 +36,14 @@ This page is only updated for breed slot funding reasons and may not be 100% upd
 * Xoloitzcuintli
 
 **Cats**
-Mutt (Shorthair)
-Kornish Rex
-Maine Coon
-Manx
-Japanese Bobtail
-Norwegian Forest
-Oriental Longhair
-Oriental Shorthair
-Ragdoll
-Russian Blue
-Abyssinian
+* Mutt (Shorthair)
+* Kornish Rex
+* Maine Coon
+* Manx
+* Japanese Bobtail
+* Norwegian Forest
+* Oriental Longhair
+* Oriental Shorthair
+* Ragdoll
+* Russian Blue
+* Abyssinian
